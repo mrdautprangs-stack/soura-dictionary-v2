@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Soura Dictionary — Search and explore Soura Unicode, Odia and English words in one place."
+    >
+
+    <meta name="theme-color" content="#2E7D32">
+
+    <meta name="application-name" content="Soura Dictionary">
+
+    <title>Soura Dictionary</title>
+
+    <!-- Progressive Web App -->
+    <link
+        rel="manifest"
+        href="manifest.webmanifest"
+    >
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+    <link rel="stylesheet" href="assets/css/dictionary.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+    <!-- Browser icon -->
+    <link rel="icon" href="favicon.ico">
+</head>
+
+<body>
+
+    <!-- Accessibility -->
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
+
+    <!-- Header -->
+    <header class="site-header" id="site-header">
+
+        <div class="header-container">
+
+            <a
+                href="index.html"
+                class="brand"
+                aria-label="Soura Dictionary Home"
+            >
+                <span class="brand-name">
+                    SOURА DICTIONARY
+                </span>
+            </a>
+
+            <nav
+                class="main-navigation"
+                aria-label="Main navigation"
+            >
+                <a href="index.html" aria-current="page">
+                    Home
+                </a>
+
+                <a href="login.html">
+                    Login
+                </a>
+
+                <a href="register.html">
+                    Register
+                </a>
+            </nav>
+
+            <button
+                type="button"
+                class="mobile-menu-button"
+                id="mobile-menu-button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="main-navigation"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- Main content -->
+    <main id="main-content">
+
+        <!-- Hero section -->
+        <section class="hero-section">
+
+            <div class="hero-container">
+
+                <p class="hero-label">
+                    LANGUAGE • KNOWLEDGE • CULTURE
+                </p>
+
+                <h1 class="hero-title">
+                    SOURА DICTIONARY
+                </h1>
+
+                <p class="hero-description">
+                    Explore Soura Unicode, Odia and English
+                    through one universal dictionary.
+                </p>
+
+                <!-- Universal dictionary search -->
+                <section
+                    class="dictionary-search-section"
+                    aria-labelledby="search-heading"
+                >
+
+                    <h2 id="search-heading">
+                        Search the Dictionary
+                    </h2>
+
+                    <p class="search-description">
+                        Enter a word in Soura, Odia or English.
+                    </p>
+
+                    <form
+                        id="dictionary-search-form"
+                        class="dictionary-search-form"
+                        role="search"
+                        autocomplete="off"
+                    >
+
+                        <label
+                            for="dictionary-search-input"
+                            class="visually-hidden"
+                        >
+                            Search in Soura, Odia or English
+                        </label>
+
+                        <input
+                            type="search"
+                            id="dictionary-search-input"
+                            name="q"
+                            placeholder="Search any word..."
+                            autocomplete="off"
+                            spellcheck="false"
+                            aria-describedby="search-help search-status"
+                            required
+                        >
+
+                        <button
+                            type="submit"
+                            id="dictionary-search-button"
+                        >
+                            Search
+                        </button>
+
+                    </form>
+
+                    <p
+                        id="search-help"
+                        class="search-help"
+                    >
+                        Supports Soura Unicode, Odia and English.
+                    </p>
+
+                    <p
+                        id="search-status"
+                        class="search-status"
+                        role="status"
+                        aria-live="polite"
+                    ></p>
+
+                </section>
+
+            </div>
+
+        </section>
+
+        <!-- Dictionary results -->
+        <section
+            class="dictionary-results-section"
+            id="dictionary-results-section"
+            aria-labelledby="results-heading"
+        >
+
+            <div class="results-container">
+
+                <h2 id="results-heading">
+                    Dictionary Results
+                </h2>
+
+                <div
+                    id="dictionary-loading"
+                    class="dictionary-loading"
+                    hidden
+                >
+                    Searching the dictionary...
+                </div>
+
+                <div
+                    id="dictionary-results"
+                    class="dictionary-results"
+                    aria-live="polite"
+                ></div>
+
+                <div
+                    id="dictionary-empty"
+                    class="dictionary-empty"
+                    hidden
+                >
+                    <h3>No matching word found</h3>
+
+                    <p>
+                        Try another word or check your spelling.
+                    </p>
+                </div>
+
+                <div
+                    id="dictionary-error"
+                    class="dictionary-error"
+                    role="alert"
+                    hidden
+                ></div>
+
+            </div>
+
+        </section>
+
+        <!-- Information section -->
+        <section class="about-section">
+
+            <div class="about-container">
+
+                <h2>About Soura Dictionary</h2>
+
+                <p>
+                    Soura Dictionary is designed to connect
+                    Soura Unicode, Odia and English in one
+                    searchable multilingual dictionary.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <p>
+                SOURА DICTIONARY
+            </p>
+
+            <p>
+                Preserving language through knowledge.
+            </p>
+
+            <p>
+                &copy; <span id="current-year"></span>
+                Soura Dictionary. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- Application JavaScript -->
+    <script
+        type="module"
+        src="assets/js/app.js"
+    ></script>
+
+</body>
+</html>
