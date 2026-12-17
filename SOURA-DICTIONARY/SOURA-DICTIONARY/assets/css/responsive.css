@@ -1,0 +1,250 @@
+
+/* =========================================
+   SOURA DICTIONARY
+   Global Responsive Styles
+   File: assets/css/responsive.css
+========================================= */
+
+/* Prevent horizontal overflow */
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+body {
+  min-width: 320px;
+}
+
+img,
+video,
+iframe,
+table {
+  max-width: 100%;
+}
+
+/* Flexible content */
+.container,
+.container-narrow,
+.section-inner,
+.card,
+.dictionary-result {
+  min-width: 0;
+}
+
+/* Large desktop screens */
+@media (min-width: 1440px) {
+  :root {
+    --container-width: 1280px;
+    --content-width: 900px;
+  }
+
+  .hero-section {
+    padding-block: 7rem;
+  }
+}
+
+/* Standard desktop and laptop */
+@media (min-width: 1025px) {
+  .main-navigation {
+    display: flex;
+  }
+
+  .mobile-menu-button {
+    display: none;
+  }
+}
+
+/* Tablet and small laptop */
+@media (max-width: 1024px) {
+  .container,
+  .section-inner {
+    width: min(calc(100% - 2rem), var(--container-width));
+  }
+
+  .home-features-grid {
+    gap: var(--space-4);
+  }
+
+  .hero-title {
+    overflow-wrap: anywhere;
+  }
+}
+
+/* Tablet portrait */
+@media (max-width: 768px) {
+  .section {
+    padding-block: var(--space-10);
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-container {
+    align-items: flex-start;
+  }
+
+  .hero-description {
+    max-width: 100%;
+  }
+
+  .dictionary-results-container {
+    width: min(calc(100% - 1.5rem), var(--content-width));
+  }
+}
+
+/* Large mobile phones */
+@media (max-width: 600px) {
+  .container,
+  .container-narrow,
+  .section-inner {
+    width: calc(100% - 1.5rem);
+  }
+
+  .search-form {
+    flex-direction: column;
+  }
+
+  .search-button {
+    width: 100%;
+  }
+
+  .home-features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .button {
+    width: 100%;
+  }
+
+  .dictionary-result-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Small mobile phones */
+@media (max-width: 380px) {
+  .container,
+  .container-narrow,
+  .section-inner {
+    width: calc(100% - 1rem);
+  }
+
+  .brand {
+    gap: var(--space-2);
+    font-size: var(--font-size-sm);
+  }
+
+  .brand-logo {
+    width: 32px;
+    height: 32px;
+  }
+
+  .hero-title {
+    font-size: 1.9rem;
+  }
+
+  .hero-description {
+    font-size: var(--font-size-sm);
+  }
+
+  .search-panel {
+    padding: var(--space-3);
+  }
+
+  .dictionary-result {
+    padding: var(--space-3);
+  }
+
+  .card {
+    padding: var(--space-3);
+  }
+}
+
+/* Very short screens */
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero-section {
+    padding-block: var(--space-8);
+  }
+
+  .site-header {
+    position: relative;
+  }
+}
+
+/* Touchscreen usability */
+@media (hover: none) and (pointer: coarse) {
+  .button,
+  .main-navigation a,
+  .mobile-menu-button,
+  .dictionary-pagination button {
+    min-height: 44px;
+  }
+}
+
+/* High contrast preference */
+@media (prefers-contrast: more) {
+  .button,
+  .form-input,
+  .form-select,
+  .form-textarea,
+  .dictionary-result {
+    border-width: 2px;
+  }
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Print-friendly layout */
+@media print {
+  .site-header,
+  .site-footer,
+  .mobile-menu-button,
+  .hero-actions,
+  .search-form,
+  .dictionary-pagination {
+    display: none !important;
+  }
+
+  body {
+    color: #000000;
+    background: #FFFFFF;
+  }
+
+  .container,
+  .container-narrow,
+  .section-inner {
+    width: 100%;
+    max-width: none;
+  }
+
+  .dictionary-result,
+  .card {
+    box-shadow: none;
+    break-inside: avoid;
+  }
+
+  a {
+    color: #000000;
+    text-decoration: underline;
+  }
+}
